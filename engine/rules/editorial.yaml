@@ -1,0 +1,23 @@
+density:
+  maxConcurrentStage: 1
+  maxConcurrentOverlays: 1
+  minGapBetweenOverlays: 6
+pacing:
+  minBeat: 3.5
+  minHoldPerWord: 0.25
+  maxBulletsPerSlide: 5
+  maxWordsPerBullet: 12
+jumpCuts:
+  bridgeWindowSec: 0.35
+  requireBridgeAtCut: true
+direction:
+  neverCopyTranscriptToCards: true
+  commandsAndCodeFromAssetsOnly: true
+  flagMissingCommandsAsNeedsReview: true
+mappings:
+  - when: "narration explains a concept, overview, prerequisites, or takeaways"
+    use: "scene_1 (left 2/3 stage + right 1/3 camera) with bulletSlide, chapterCard, or dataFlow"
+  - when: "narration demonstrates terminal, IDE, browser, or live output"
+    use: "scene_2 (92% styled screen + bottom-right PiP) + zoom + exact callout (variant: command)"
+  - when: "narration introduces a hook, heavy architecture, or full-screen flow graph"
+    use: "scene_3 (100% full-screen stage, voiceover continues) with dataFlow or animationClip"

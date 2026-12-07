@@ -1,0 +1,43 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Dependencies & Environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Personal notes & local test specs
+prompts.txt
+testcase_*.md
+
+# Video, audio & rendered outputs
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.mkv
+*.MKV
+*.webm
+*.avi
+*.mp3
+*.wav
+*.m4a
+
+# Local episodes (keep placeholder only)
+episodes/*
+!episodes/.gitkeep
+!episodes/README.md
+
+# Build & Remotion caches
+build/
+engine/build/
+engine/.remotion/
+*.log

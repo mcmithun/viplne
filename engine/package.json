@@ -1,0 +1,41 @@
+{
+  "name": "video-pipeline-engine",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Synced dual-track Remotion + HyperFrames video pipeline engine and vp CLI",
+  "scripts": {
+    "vp": "tsx cli/vp.ts",
+    "studio": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/media": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/tailwind-v4": "^4.0.0",
+    "chokidar": "^4.0.3",
+    "commander": "^13.1.0",
+    "elkjs": "^0.10.0",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "tailwindcss": "^4.0.0",
+    "yaml": "^2.7.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/web": "^0.0.166",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.5"
+  }
+}
